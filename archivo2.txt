@@ -1,0 +1,3 @@
+este es un archivo .txt en cual voy a actualizar haciendo uso del comando git add "archivo2.txt"
+
+este comentario es una actualizacion del archivo!! como actualize el archivo con este texto, se tiene que volver a actualizar este archivo con un "git add"
